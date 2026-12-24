@@ -1,0 +1,21 @@
+# secrets
+.env*
+*.pem
+*.key
+credentials*.json
+token*.json
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Python and Node leftovers
+__pycache__/
+*.pyc
+node_modules/
+# test output
+test-results/
+playwright-report/
+# v3 databases pulled from the VEX Events API: too big for git, rebuilt with v3/tools/pull_official.py and build_clean.py
+v3/data/
+# v3/app/data/ (written by v3/tools/export_app.py) is committed, so the app works after a pull
