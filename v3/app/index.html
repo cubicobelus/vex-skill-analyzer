@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#141414">
+<title>VEX Skill Analyzer</title>
+<meta name="description" content="Ratings, records and a match predictor for every VEX V5 team in the Over Under, High Stakes and Push Back seasons.">
+<meta property="og:title" content="VEX Skill Analyzer">
+<meta property="og:description" content="Ratings, records and a match predictor for every VEX V5 team in the Over Under, High Stakes and Push Back seasons.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cubicobelus.github.io/vex-skill-analyzer/">
+<meta property="og:image" content="https://cubicobelus.github.io/vex-skill-analyzer/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <div class="bar">
+    <a class="brand" id="home" href="#/pushback">VEX Skill Analyzer</a>
+    <nav aria-label="Screens">
+      <a id="nav-board" href="#/pushback">Leaderboard</a>
+      <a id="nav-skills" href="#/pushback/skills">Skills</a>
+      <a id="nav-regions" href="#/pushback/regions">Regions</a>
+      <a id="nav-graph" href="#/pushback/graph">Trends</a>
+      <a id="nav-records" href="#/pushback/records"><span class="long">Season </span>Records</a>
+      <a id="nav-predict" href="#/pushback/predict"><span class="long">Match </span>Predictor</a>
+    </nav>
+    <div class="seasons" id="seasons" role="group" aria-label="Season"></div>
+  </div>
+  <div id="hero"></div>
+</header>
+<main id="main"><p class="note">Loading…</p></main>
+<footer>
+  <p><b>RSI</b> rates how much a team adds to its alliance's winning margin, from every tournament match plus its best skills scores. A typical team is 50 in every season, and 10 points is one standard deviation. <a href="https://github.com/cubicobelus/vex-skill-analyzer#how-the-numbers-work">How the numbers work</a></p>
+  <p>Leagues are left out, so records can differ a little from official ones. Some names may be from a later year. Data from the VEX Events API. Not affiliated with VEX Robotics or the REC Foundation.</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/leaderboard.js"></script>
+<script src="js/regions.js"></script>
+<script src="js/team.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/records.js"></script>
+<script src="js/predictor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
